@@ -1,0 +1,350 @@
+/* PURCHASES PAGE */
+
+.purchases-page {
+  padding: 30px;
+  background: #f5f7fb;
+  min-height: 100%;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  color: #172849;
+}
+
+/* PAGE HEADING */
+
+.purchases-page .section-heading {
+  margin-bottom: 30px;
+}
+
+.purchases-page .section-heading h1 {
+  margin: 8px 0;
+  font-size: 30px;
+  font-weight: 750;
+  color: #142448;
+}
+
+.purchases-page .section-heading h2 {
+  margin: 7px 0;
+  color: #172849;
+  font-size: 18px;
+  font-weight: 750;
+}
+
+.purchases-page .section-heading p,
+.purchases-page .table-heading p {
+  margin: 0;
+  color: #8791a3;
+  font-size: 13px;
+}
+
+/* STATISTICS CARDS */
+
+.purchases-page .dashboard-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.purchases-page .stat-card {
+  min-width: 0;
+  padding: 23px;
+  background: #ffffff;
+  border: 1px solid #e9edf4;
+  border-top: 3px solid #bd9544;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(20, 36, 72, 0.035);
+  transition: 0.25s;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.purchases-page .stat-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 9px 22px rgba(20, 36, 72, 0.08);
+}
+
+.purchases-page .stat-icon {
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  background: #f0f3f9;
+  color: #bd9544;
+  font-size: 20px;
+}
+
+.purchases-page .stat-card h3 {
+  margin: 0 0 10px;
+  color: #7f899b;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.purchases-page .stat-card h2 {
+  margin: 0;
+  color: #142448;
+  font-size: 24px;
+  font-weight: 750;
+  overflow-wrap: anywhere;
+}
+
+/* FORM AND TABLE CARDS */
+
+.purchases-page .form-card,
+.purchases-page .table-card {
+  min-width: 0;
+  padding: 24px;
+  margin-bottom: 20px;
+  background: #ffffff;
+  border: 1px solid #e9edf4;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(20, 36, 72, 0.035);
+}
+
+.purchases-page .form-card {
+  border-top: 3px solid #bd9544;
+}
+
+.purchases-page .table-card {
+  border-top: 3px solid #4777b9;
+}
+
+/* SECTION HEADINGS */
+
+.purchases-page .form-card .section-heading {
+  margin-bottom: 22px;
+}
+
+.purchases-page .table-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.purchases-page .table-heading h2 {
+  margin: 7px 0;
+  color: #172849;
+  font-size: 18px;
+  font-weight: 750;
+}
+
+/* FORM GRID */
+
+.purchases-page .form-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.purchases-page .form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.purchases-page .form-group label {
+  color: #293b5b;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.purchases-page .form-group input,
+.purchases-page .form-group select {
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 43px;
+  padding: 10px 12px;
+  border: 1px solid #dfe4ed;
+  border-radius: 6px;
+  outline: none;
+  color: #172849;
+  background: #ffffff;
+  font-family: inherit;
+  font-size: 13px;
+  transition: 0.2s;
+}
+
+.purchases-page .form-group input:focus,
+.purchases-page .form-group select:focus {
+  border-color: #bd9544;
+  box-shadow: 0 0 0 3px rgba(189, 149, 68, 0.10);
+}
+
+/* ADD PRODUCTS HEADING */
+
+.purchases-page .form-card > div[style] h3 {
+  color: #172849;
+  font-size: 15px;
+  font-weight: 750;
+}
+
+.purchases-page .form-card > div[style] p {
+  color: #8791a3;
+  font-size: 13px;
+}
+
+/* BUTTONS */
+
+.purchases-page .form-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.purchases-page .primary-btn,
+.purchases-page .delete-btn {
+  padding: 10px 17px;
+  border: none;
+  border-radius: 7px;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.purchases-page .primary-btn {
+  background: #172d54;
+  color: #ffffff;
+}
+
+.purchases-page .primary-btn:hover {
+  background: #bd9544;
+}
+
+.purchases-page .primary-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.purchases-page .delete-btn {
+  background: #fff0ed;
+  color: #ce6257;
+}
+
+.purchases-page .delete-btn:hover {
+  background: #ce6257;
+  color: #ffffff;
+}
+
+/* ERROR MESSAGE */
+
+.purchases-page .form-card > p {
+  margin-top: 15px;
+  color: #dc3545;
+  font-size: 13px;
+}
+
+/* TABLE HEADING */
+
+.purchases-page .table-heading {
+  margin-bottom: 22px;
+}
+
+/* TABLE */
+
+.purchases-page .table-responsive {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.purchases-page table {
+  width: 100%;
+  min-width: 650px;
+  border-collapse: collapse;
+}
+
+.purchases-page table thead {
+  background: #f4f6fa;
+}
+
+.purchases-page table th {
+  padding: 14px;
+  border-bottom: 1px solid #e9edf4;
+  color: #7f899b;
+  text-align: left;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.purchases-page table td {
+  padding: 15px 14px;
+  border-bottom: 1px solid #edf0f5;
+  color: #34445e;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.purchases-page table tbody tr:hover {
+  background: #fafbfe;
+}
+
+.purchases-page .product-name {
+  color: #172849;
+  font-weight: 700;
+}
+
+.purchases-page .empty-message {
+  padding: 30px 10px;
+  color: #929cab;
+  text-align: center;
+  font-size: 12px;
+}
+
+/* PURCHASE TOTAL */
+
+.purchases-page .table-card > div[style] {
+  border-top: 1px solid #edf0f5;
+  margin-top: 12px;
+}
+
+.purchases-page .table-card > div[style] h2 {
+  color: #142448;
+  font-size: 21px;
+  font-weight: 750;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .purchases-page .dashboard-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .purchases-page .form-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .purchases-page {
+    padding: 17px;
+  }
+
+  .purchases-page .dashboard-cards,
+  .purchases-page .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .purchases-page .form-card,
+  .purchases-page .table-card {
+    padding: 17px;
+  }
+
+  .purchases-page .table-heading {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .purchases-page .form-buttons {
+    flex-wrap: wrap;
+  }
+}
