@@ -1,73 +1,62 @@
 # Inventory Management System (IMS)
 
-A web-based Inventory Management System built using Django REST Framework and React. This application helps manage products, sales, purchases, stock levels, and business reports through an intuitive dashboard.
+A full-stack Inventory Management System built using **Django REST Framework and React**. This application helps businesses manage products, sales, purchases, stock levels, and business reports through a modern and user-friendly dashboard.
 
-## Features
+## Key Features
 
-### Authentication and Roles
+### 1. Authentication & User Roles
 - Secure JWT-based authentication.
 - Admin and Staff roles.
 - Role-based access control.
 
-### Dashboard
+### 2. Dashboard
 - Today's sales revenue.
-- Today's bills.
-- Today's purchases.
+- Today's bills and purchases.
 - Low-stock product monitoring.
 - Last 7 days sales overview.
 
-### Product Management
+### 3. Product Management
 - Add, view, edit, and search products.
+- Manage product prices and stock.
 - Admin-only product deletion.
-- Stock and price management.
 
-### Sales Management
+### 4. Sales Management
 - Generate sales bills.
-- Customer details.
-- Automatic stock reduction after sales.
+- Store customer details.
+- Automatically reduce stock after sales.
 
-### Purchase Management
+### 5. Purchase Management
 - Record product purchases.
-- Automatic stock updates after purchases.
+- Automatically update stock after purchases.
 
-### Reports
+### 6. Reports & Analytics
 - Admin-only reports section.
 - Date-based filtering.
-- Sales and business summaries.
+- Sales summaries.
 - Product sales information.
-- CSV export.
+- CSV report export.
 
 ## Technology Stack
 
-**Frontend**
-- React
-- JavaScript
-- HTML5
-- CSS3
-- Bootstrap
-- Axios
-- Vite
-
-**Backend**
-- Python
-- Django
-- Django REST Framework
-- Simple JWT
-
-**Database**
-- SQLite
+| Category | Technologies |
+|---|---|
+| Frontend | React, JavaScript, HTML5, CSS3, Bootstrap |
+| Backend | Python, Django, Django REST Framework |
+| Authentication | Simple JWT |
+| API Communication | Axios |
+| Database | SQLite |
+| Build Tool | Vite |
 
 ## Project Structure
 
 ```text
-ims_project/
+Inventory-Management-System/
 │
 ├── ims_backend/
 │   ├── core/
 │   ├── inventory/
 │   ├── manage.py
-│   ├── requirements.txt
-│   └── .env
+│   └── requirements.txt
 │
 ├── ims_frontend/
 │   ├── public/
@@ -75,25 +64,49 @@ ims_project/
 │   ├── package.json
 │   └── vite.config.js
 │
+├── .gitignore
 └── README.md
 ```
 
 ## Installation and Setup
 
+### Prerequisites
+
+- Python 3.10 or later
+- Node.js and npm
+- Git
+
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd ims_project
+git clone https://github.com/Rutuja6363/Inventory-Management-System.git
+
+cd Inventory-Management-System
 ```
 
 ### 2. Backend Setup
 
+Create a virtual environment:
+
 ```bash
 python -m venv venv
-venv\Scripts\activate
+```
 
+Activate the virtual environment:
+
+```bash
+venv\Scripts\activate
+```
+
+Navigate to the backend folder:
+
+```bash
 cd ims_backend
+```
+
+Install dependencies:
+
+```bash
 pip install -r requirements.txt
 ```
 
@@ -121,39 +134,49 @@ Start the backend server:
 python manage.py runserver
 ```
 
-Backend URL: `http://127.0.0.1:8000/`
+Backend URL: http://127.0.0.1:8000/
 
 ### 3. Frontend Setup
 
-Open another terminal:
+Open a new terminal and navigate to the frontend folder:
 
 ```bash
-cd ims_project/ims_frontend
+cd Inventory-Management-System/ims_frontend
+```
+
+Install dependencies:
+
+```bash
 npm install
+```
+
+Start the frontend development server:
+
+```bash
 npm run dev
 ```
 
-Frontend URL: `http://localhost:5173/`
+Frontend URL: http://localhost:5173/
 
 ## User Roles
 
-| Feature | Admin | Staff |
+| Features | Admin | Staff |
 |---|---|---|
 | Dashboard | Yes | Yes |
 | View Products | Yes | Yes |
 | Add Products | Yes | No |
 | Edit Products | Yes | No |
 | Delete Products | Yes | No |
-| Sales | Yes | Yes |
-| Purchases | Yes | Yes |
-| Reports | Yes | No |
+| Sales Management | Yes | Yes |
+| Purchase Management | Yes | Yes |
+| Reports & Analytics | Yes | No |
 
-## Security Notes
+## Security
 
-- JWT authentication is used for API access.
-- Backend permissions enforce role-based restrictions.
-- Environment variables are used to store the Django secret key.
-- Sensitive files and local databases are excluded from Git.
+- JWT-based authentication.
+- Role-based API permissions.
+- Environment variables for sensitive configuration.
+- `.env`, virtual environments, databases, and generated files excluded from Git.
 
 ## Future Enhancements
 
@@ -163,4 +186,10 @@ Frontend URL: `http://localhost:5173/`
 
 ## Author
 
-Developed as a Full Stack Development Project.
+**Rutuja Bhondave**
+
+Full Stack Development Project
+
+---
+
+If you find this project useful, feel free to explore the repository!
