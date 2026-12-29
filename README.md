@@ -193,3 +193,20 @@ Full Stack Development Project
 ---
 
 If you find this project useful, feel free to explore the repository!
+
+## Application Screenshots
+
+### 1. Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### 2. Products Management
+![Products](screenshots/products.png)
+
+### 3. Sales Management
+![Sales](screenshots/sales.png)
+
+### 4. Purchase Management
+![Purchases](screenshots/purchase.png)
+
+### 5. Reports & Analytics
+![Reports](screenshots/reports.png)
