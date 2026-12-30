@@ -25,3 +25,6 @@ Thumbs.db
 
 # Generated Reports
 IMS_Sales_Report.csv
+
+# Django Static Files
+ims_backend/staticfiles/
