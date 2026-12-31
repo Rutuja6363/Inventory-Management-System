@@ -28,3 +28,6 @@ IMS_Sales_Report.csv
 
 # Django Static Files
 ims_backend/staticfiles/
+
+# Database Backup
+ims_backend/db_backup_before_cost_fix.sqlite3
