@@ -5,13 +5,13 @@ A full-stack Inventory Management System built using **Django REST Framework and
 ## Key Features
 
 ### 1. Authentication & User Roles
-- Secure JWT-based authentication.
+- JWT-based authentication.
 - Admin and Staff roles.
 - Role-based access control.
 
 ### 2. Dashboard
 - Today's sales revenue.
-- Today's bills and purchases.
+- Today's bills.
 - Low-stock product monitoring.
 - Last 7 days sales overview.
 
@@ -27,7 +27,7 @@ A full-stack Inventory Management System built using **Django REST Framework and
 
 ### 5. Purchase Management
 - Record product purchases.
-- Automatically update stock after purchases.
+- Automatically increase stock after purchases.
 
 ### 6. Reports & Analytics
 - Admin-only reports section.
@@ -40,7 +40,7 @@ A full-stack Inventory Management System built using **Django REST Framework and
 
 | Category | Technologies |
 |---|---|
-| Frontend | React, JavaScript, HTML5, CSS3, Bootstrap |
+| Frontend | React, JavaScript, HTML5, CSS3 |
 | Backend | Python, Django, Django REST Framework |
 | Authentication | Simple JWT |
 | API Communication | Axios |
@@ -51,28 +51,29 @@ A full-stack Inventory Management System built using **Django REST Framework and
 
 ```text
 Inventory-Management-System/
-│
-├── ims_backend/
-│   ├── core/
-│   ├── inventory/
-│   ├── manage.py
-│   └── requirements.txt
-│
-├── ims_frontend/
-│   ├── public/
-│   ├── src/
-│   ├── package.json
-│   └── vite.config.js
-│
-├── .gitignore
-└── README.md
+|
+|-- ims_backend/
+|   |-- core/
+|   |-- inventory/
+|   |-- manage.py
+|   |-- requirements.txt
+|
+|-- ims_frontend/
+|   |-- public/
+|   |-- src/
+|   |-- package.json
+|   |-- vite.config.js
+|
+|-- screenshots/
+|-- .gitignore
+|-- README.md
 ```
 
 ## Installation and Setup
 
 ### Prerequisites
 
-- Python 3.10 or later
+- Python 3.12 or later
 - Node.js and npm
 - Git
 
@@ -138,10 +139,12 @@ Backend URL: http://127.0.0.1:8000/
 
 ### 3. Frontend Setup
 
-Open a new terminal and navigate to the frontend folder:
+Open a new terminal in the project root folder.
+
+Navigate to the frontend folder:
 
 ```bash
-cd Inventory-Management-System/ims_frontend
+cd ims_frontend
 ```
 
 Install dependencies:
@@ -164,8 +167,8 @@ Frontend URL: http://localhost:5173/
 |---|---|---|
 | Dashboard | Yes | Yes |
 | View Products | Yes | Yes |
-| Add Products | Yes | No |
-| Edit Products | Yes | No |
+| Add Products | Yes | Yes |
+| Edit Products | Yes | Yes |
 | Delete Products | Yes | No |
 | Sales Management | Yes | Yes |
 | Purchase Management | Yes | Yes |
@@ -184,6 +187,23 @@ Frontend URL: http://localhost:5173/
 - Improved reporting and visualization.
 - Additional inventory management features.
 
+## Application Screenshots
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Products Management
+![Products](screenshots/products.png)
+
+### Sales Management
+![Sales](screenshots/sales.png)
+
+### Purchase Management
+![Purchases](screenshots/purchase.png)
+
+### Reports & Analytics
+![Reports](screenshots/reports.png)
+
 ## Author
 
 **Rutuja Bhondave**
@@ -193,20 +213,3 @@ Full Stack Development Project
 ---
 
 If you find this project useful, feel free to explore the repository!
-
-## Application Screenshots
-
-### 1. Dashboard
-![Dashboard](screenshots/dashboard.png)
-
-### 2. Products Management
-![Products](screenshots/products.png)
-
-### 3. Sales Management
-![Sales](screenshots/sales.png)
-
-### 4. Purchase Management
-![Purchases](screenshots/purchase.png)
-
-### 5. Reports & Analytics
-![Reports](screenshots/reports.png)
