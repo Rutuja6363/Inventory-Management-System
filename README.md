@@ -163,16 +163,18 @@ Frontend URL: http://localhost:5173/
 
 ## User Roles
 
-| Features | Admin | Staff |
-|---|---|---|
-| Dashboard | Yes | Yes |
-| View Products | Yes | Yes |
-| Add Products | Yes | Yes |
-| Edit Products | Yes | Yes |
-| Delete Products | Yes | No |
-| Sales Management | Yes | Yes |
-| Purchase Management | Yes | Yes |
-| Reports & Analytics | Yes | No |
+| **Features**        | **Admin** | **Staff** |
+| ------------------- | --------- | --------- |
+| Dashboard           | Yes       | Yes       |
+| View Products       | Yes       | Yes       |
+| Add Products        | Yes       | No        |
+| Edit Products       | Yes       | No        |
+| Delete Products     | Yes       | No        |
+| Sales Management    | Yes       | Yes       |
+| Purchase Management | Yes       | Yes       |
+| Reports & Analytics | Yes       | No        |
+
+**Note:** Sales and Purchase records can be viewed and created by both Admin and Staff. Editing and deleting these records are not currently supported.
 
 ## Security
 
